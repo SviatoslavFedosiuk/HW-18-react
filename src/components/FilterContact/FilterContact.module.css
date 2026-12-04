@@ -1,0 +1,23 @@
+
+.searchInput {
+  display: block;
+  width: 96.5%;
+  padding: 16px 20px;
+  border: 1px solid #e6e1f1;
+  border-radius: 15px;
+  outline: none;
+  background: #ffffff;
+  color: #30294b;
+  font-size: 15px;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 14px rgba(39, 29, 83, 0.03);
+}
+
+.searchInput::placeholder {
+  color: #aaa4ba;
+}
+
+.searchInput:focus {
+  border-color: #795ce5;
+  box-shadow: 0 0 0 4px rgba(121, 92, 229, 0.12);
+}

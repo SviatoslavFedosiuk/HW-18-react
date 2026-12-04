@@ -1,0 +1,71 @@
+.contactList {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+  display: grid;
+  gap: 14px;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 25px 0;
+  display: grid;
+  gap: 14px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 22px;
+  background: #ffffff;
+  border: 1px solid #ebe8f5;
+  border-radius: 18px;
+  box-shadow: 0 4px 14px rgba(39, 29, 83, 0.04);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.contactItem:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(39, 29, 83, 0.09);
+}
+
+.contactInfo h2 {
+  margin: 0 0 7px;
+  font-size: 17px;
+  font-weight: 650;
+  color: #30294b;
+}
+
+.contactInfo p {
+  margin: 0;
+  color: #8d87a2;
+  font-size: 14px;
+}
+
+.deleteBtn {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  background: #fff0f1;
+  color: #e05265;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.deleteBtn:hover {
+  background: #e05265;
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .contactItem {
+    padding: 16px;
+  }
+
+  .contactInfo h2 {
+    font-size: 15px;
+  }
+}
